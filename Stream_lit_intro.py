@@ -11,7 +11,3 @@ def greet(name):
     print('hello', name)
 """
 st.code(code_example, language="python")
-
-st.divider()
-
-st.image(os.path.join(os.getcwd(), "Screenshot.22.png"))
